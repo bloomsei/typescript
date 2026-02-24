@@ -1,14 +1,21 @@
 {
-  "name": "typescript-learning",
-  "private": true,
-  "workspaces": [
-    "packages/**/*"
-  ],
-  "devDependencies": {
-    "typescript": "^5.9.3"
-  },
-  "scripts": {
-    "build": "tsc --build",
-    "clean": "tsc --build --clean"
-  }
+    "name": "typescript-learning",
+    "private": true,
+    "workspaces": [
+        "packages/**/*"
+    ],
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.0.2",
+        "eslint-config-prettier": "^10.1.8",
+        "prettier": "^3.8.1",
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.56.1"
+    },
+    "scripts": {
+        "build": "tsc --build",
+        "clean": "tsc --build --clean",
+        "lint": "eslint .",
+        "format": "prettier --write ."
+    }
 }
