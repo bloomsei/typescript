@@ -10,7 +10,9 @@ export abstract class Video {
     }
 
     printItem(): void {
-        console.log(`${this.title} was created in ${this.year} and produced by ${this.producer}`);
+        console.log(
+            `${this.title} was created in ${this.year} and produced by ${this.producer}`,
+        );
     }
 
     private _producer: string = '';
@@ -26,7 +28,11 @@ export abstract class Video {
 }
 
 export class Documentary extends Video {
-    constructor(title: string, year: number, public subject: string) {
+    constructor(
+        title: string,
+        year: number,
+        public subject: string,
+    ) {
         super(title, year);
     }
 
@@ -46,7 +52,7 @@ let Musical = class extends Video {
         console.log('MUSICAL');
         console.log(`Producer: ${this.producer}`);
     }
-}
+};
 
 function logMethodInfo(original: any, _context: ClassMethodDecoratorContext) {
     function replacementMethod(this: any, ...args: any[]) {

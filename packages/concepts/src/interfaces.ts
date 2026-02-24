@@ -12,7 +12,10 @@ interface User {
 class Elayne implements User {
     readonly createdAt: Date;
 
-    constructor(public id: number, public name: string) {
+    constructor(
+        public id: number,
+        public name: string,
+    ) {
         this.createdAt = new Date();
     }
 
@@ -21,18 +24,16 @@ class Elayne implements User {
     }
 }
 
-const elayne: User = new Elayne(1, "Queen");
+const elayne: User = new Elayne(1, 'Queen');
 console.log(elayne.getProfile());
 
 // Interface used directly with an object literal
 const princess: User = {
     id: 2,
-    name: "Princess",
+    name: 'Princess',
     createdAt: new Date(),
     getProfile() {
         return `This is ${this.name}`;
-    }
-}
+    },
+};
 console.log(princess.getProfile());
-
-

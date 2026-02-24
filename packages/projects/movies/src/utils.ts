@@ -18,6 +18,6 @@ export class Favourites<T extends Favourite> {
     }
 
     printTitles(): void {
-        this._items.forEach(item => console.log(item.title));
+        this._items.forEach((item) => console.log(item.title));
     }
 }

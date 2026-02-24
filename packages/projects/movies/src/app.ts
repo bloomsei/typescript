@@ -18,17 +18,14 @@ function getMoviesByDirector(director: string): Promise<string[]> {
 async function logSearchResults(director: string) {
     let foundMovies = await getMoviesByDirector(director);
     console.log(foundMovies);
-    
 }
 
 console.log('Getting movies...');
-logSearchResults('Akira Kurosawa')
-    .catch(err => console.log(err));
+logSearchResults('Akira Kurosawa').catch((err) => console.log(err));
 console.log('Got movies!');
 
 let favouriteMovies = new Favourites<Movie>();
-GetAllMovies().forEach(movie => favouriteMovies.add(movie));
+GetAllMovies().forEach((movie) => favouriteMovies.add(movie));
 
 let documentary = new Documentary('The Civil War', 1990, 'American Civil War');
 documentary.printItem();
-
