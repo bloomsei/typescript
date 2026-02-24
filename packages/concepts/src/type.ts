@@ -4,6 +4,7 @@ export {};
 type Status = 'active' | 'inactive' | 'pending';
 
 const myStatus: Status = 'active'; // Valid, will be checked by compiler
+console.log(myStatus);
 
 type Response<T> = {
     status: Status;

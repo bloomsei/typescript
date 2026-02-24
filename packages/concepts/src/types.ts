@@ -1,16 +1,18 @@
+/* eslint-disable @typescript-eslint/no-explicit-any, @typescript-eslint/no-unused-vars */
+/* eslint-disable no-useless-assignment */
 export {};
 
 // Primitives
-let name: string = 'Elayne';
-let age: number = 39;
-let isAwesome: boolean = true;
+const name: string = 'Elayne';
+const age: number = 39;
+const isAwesome: boolean = true;
 
 // Arrays
-let luckyNumbers: number[] = [7, 13, 42];
-let favoriteColors: Array<string> = ['purple', 'pink'];
+const luckyNumbers: number[] = [7, 13, 42];
+const favoriteColors: Array<string> = ['purple', 'pink'];
 
 // Tuples
-let hero: [string, number] = ['Ada Lovelace', 1815];
+const hero: [string, number] = ['Ada Lovelace', 1815];
 
 // Enums
 enum Color {
@@ -22,11 +24,13 @@ enum Color {
 let id: string | number;
 id = 1;
 id = 'uuid-1234';
+console.log(id);
 
 // Any Type
 let anythingGoes: any = 'Could be anything';
 anythingGoes = age;
 anythingGoes = hero;
+console.log(anythingGoes);
 
 // Unknown Type ---- have to type check before using
 let unknownValue: unknown = 'I could be anything too';
@@ -47,14 +51,14 @@ function throwError(message: string): never {
 // throwError("This is an error message.");
 
 // Object Type
-let person: { name: string; age: number } = {
+const person: { name: string; age: number } = {
     name: name,
     age: age,
 };
 
 // Literal Types
 type Direction = 'North' | 'South' | 'East' | 'West';
-let travelDirection: Direction = 'North';
+const travelDirection: Direction = 'North';
 
 console.log(name);
 console.log(age);

@@ -1,3 +1,6 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+/* eslint-disable @typescript-eslint/no-unused-vars */
+
 export abstract class Video {
     private title: string;
     protected year: number;
@@ -47,7 +50,7 @@ export class Documentary extends Video {
     }
 }
 
-let Musical = class extends Video {
+const Musical = class extends Video {
     printCredits(): void {
         console.log('MUSICAL');
         console.log(`Producer: ${this.producer}`);

@@ -34,7 +34,7 @@ const stringRepository: Repository<string> = {
         return `${id}`;
     },
     save(entity: string) {
-        console.log('I promise I have saved ${string}!');
+        console.log(`I promise I have saved ${entity}!`);
     },
 };
 
