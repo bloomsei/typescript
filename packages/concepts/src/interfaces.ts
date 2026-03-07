@@ -1,4 +1,4 @@
-export {User};
+export { User };
 
 // Any object of right shape matches the interface, does not have to explicitly implement it
 interface User {
